@@ -37,7 +37,7 @@
     <repositories>
              <repository>
                     <id>flm-feed</id>
-                    <url>https://pkgs.dev.azure.com/afsanabegummd00/MyFirstProject/_packaging/flm-feed/maven/v1</url>
+                    <url>http://56.228.35.189:8081/repository/Mynexus/</url>
                     <releases>
                       <enabled>true</enabled>
                       </releases>
