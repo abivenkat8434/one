@@ -60,7 +60,7 @@
 </repository>
         <snapshotRepository>
             <id>nexusRepo</id>
-            <url>http://56.228.35.189:8081/repository/Mynexus/</url>
+            <url>http://13.51.169.144:8081/repository/Mydeployment/</url>
         </snapshotRepository>
     </distributionManagement>
 
